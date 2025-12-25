@@ -1,0 +1,28 @@
+{
+  "students": [
+    {
+      "id": "1",
+      "name": "hari",
+      "batch": "javascript",
+      "age": 22,
+      "city": "hyd",
+      "marks": 78,
+      "gender": "male"
+    },
+    {
+      "id": "3",
+      "name": "ravi",
+      "batch": "javascript",
+      "age": 24,
+      "city": "hyd",
+      "marks": 73,
+      "gender": "male"
+    },
+    {
+      "id": 4,
+      "name": "Ravi",
+      "age": 24,
+      "city": "Delhi"
+    }
+  ]
+}
